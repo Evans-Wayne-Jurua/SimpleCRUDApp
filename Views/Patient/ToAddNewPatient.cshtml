@@ -1,0 +1,39 @@
+﻿@model IEnumerable<SimpleCRUDAppEvansJ.Models.patient_tbl>
+
+@{
+    ViewBag.Title = "ToAddNewPatient";
+}
+
+<h2>ToAddNewPatient</h2>
+
+<p>
+    @Html.ActionLink("Create New", "ToAddPatient")
+</p>
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.patient_name)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.patient_age)
+        </th>
+        <th></th>
+    </tr>
+
+@foreach (var item in Model) {
+    <tr>
+        <td>
+            @Html.DisplayFor(modelItem => item.patient_name)
+        </td>
+        <td>
+            @Html.DisplayFor(modelItem => item.patient_age)
+        </td>
+        <td>
+            @Html.ActionLink("Edit", "Edit", new { id=item.patient_id }) |
+            @Html.ActionLink("Details", "Details", new { id=item.patient_id }) |
+            @Html.ActionLink("Delete", "Delete", new { id=item.patient_id })
+        </td>
+    </tr>
+}
+
+</table>

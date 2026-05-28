@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="PatientBatch2DBModelStoreContainer" CdmEntityContainer="PatientBatch2DBEntities">
+    <EntitySetMapping Name="patient_tbl">
+      <EntityTypeMapping TypeName="PatientBatch2DBModel.patient_tbl">
+        <MappingFragment StoreEntitySet="patient_tbl">
+          <ScalarProperty Name="patient_id" ColumnName="patient_id" />
+          <ScalarProperty Name="patient_name" ColumnName="patient_name" />
+          <ScalarProperty Name="patient_age" ColumnName="patient_age" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>
